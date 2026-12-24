@@ -1,0 +1,24 @@
+# Hotpads Rental Scraper MCP Wrapper Kit
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for the Hotpads Rental Scraper API on RapidAPI. Extracts US apartments, houses, condos, townhomes, and rooms by city or ZIP code with 39 structured fields including price_min, price_max, beds_min, baths_min, sqft_min, address, coordinates, listed_at, available_date, is_verified, units_available, phone, amenities, lead_score, and optional detail-page pet_policy and schools.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/hotpads-rental-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, and RapidAPI pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/hotpads-rental-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/hotpads-rental-scraper-mcp/blob/main/python/hotpads_rental_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/hotpads-rental-scraper-mcp/blob/main/examples/live-sample-listings.json): Verified HTTP 201 response (5 Austin, TX apartment listings, 39 fields per listing).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/hotpads-rental-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [RapidAPI Listing](https://rapidapi.com/benthepythondev0/api/hotpads-rental-scraper): Endpoint docs, free BASIC plan (10 requests/mo), and paid tiers.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/hotpads-rental-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `search_hotpads_rentals`: Search US HotPads cities or ZIP codes by property type, rent range, bedrooms, pet policy, and sortBy (best_match, newest, price_low_to_high, price_high_to_low), returning up to 20 listings with 39 fields per call.
+- `get_hotpads_listing_details`: Fetch detail-page fields (baths, sqft, amenities, description, phone, pet_policy, available_date, schools) for direct HotPads /pad or /building URLs.
+- `find_top_hotpads_leads`: Filter and rank HotPads listings by minimum lead_score, is_verified badge, contact phone availability, special offers, and minimum units_available.
+- `summarize_hotpads_market`: Aggregate min/median/max monthly rent, verified share, phone-contact share, total units available, average lead_score, ZIP code counts, newest listed_at, and top 5 leads.
+
+## Key Facts
+- Endpoint: POST https://hotpads-rental-scraper.p.rapidapi.com/
+- Authentication: x-rapidapi-key and x-rapidapi-host headers (no browser or HotPads login required)
+- License: MIT
+- Last verified: 2026-12-24

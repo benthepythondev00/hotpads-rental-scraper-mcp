@@ -1,0 +1,41 @@
+{
+  "name": "hotpads-rental-scraper-mcp",
+  "version": "1.0.0",
+  "description": "MIT-licensed MCP server wrapper for Hotpads Rental Scraper (US Apartments, Houses, Pet Policy, Schools & Lead Score) on RapidAPI.",
+  "type": "module",
+  "license": "MIT",
+  "main": "src/server.mjs",
+  "bin": {
+    "hotpads-rental-scraper-mcp": "src/server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/test_wrapper.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "hotpads",
+    "hotpads-scraper",
+    "rental-listings",
+    "real-estate",
+    "apartments",
+    "rapidapi",
+    "claude",
+    "cursor",
+    "chatgpt",
+    "ai-agents"
+  ],
+  "homepage": "https://rapidapi.com/benthepythondev0/api/hotpads-rental-scraper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/hotpads-rental-scraper-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/benthepythondev00/hotpads-rental-scraper-mcp/issues"
+  },
+  "author": "benthepythondev00"
+}

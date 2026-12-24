@@ -1,0 +1,22 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "rapidapi_key",
+      "description": "RapidAPI key for Hotpads Rental Scraper",
+      "password": true
+    }
+  ],
+  "servers": {
+    "hotpads-rental-scraper": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/src/server.mjs"
+      ],
+      "env": {
+        "RAPIDAPI_KEY": "${input:rapidapi_key}"
+      }
+    }
+  }
+}

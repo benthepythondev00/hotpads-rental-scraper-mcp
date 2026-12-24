@@ -1,0 +1,75 @@
+{
+  "model": "gpt-4.1-mini",
+  "tools": [
+    {
+      "type": "function",
+      "name": "search_hotpads_rentals",
+      "description": "Search US rental listings on HotPads via RapidAPI (up to 20 rows, 39 fields per listing).",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "location": {
+            "type": "string",
+            "description": "City slug (austin-tx), city name, or ZIP code (78758)."
+          },
+          "propertyType": {
+            "type": "string",
+            "enum": [
+              "apartments-for-rent",
+              "houses-for-rent",
+              "condos-for-rent",
+              "townhomes-for-rent",
+              "rooms-for-rent"
+            ]
+          },
+          "minPrice": {
+            "type": "integer"
+          },
+          "maxPrice": {
+            "type": "integer"
+          },
+          "minBeds": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4
+          },
+          "maxBeds": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "petsAllowed": {
+            "type": "string",
+            "enum": [
+              "",
+              "dogs",
+              "cats",
+              "dogs,cats"
+            ]
+          },
+          "sortBy": {
+            "type": "string",
+            "enum": [
+              "best_match",
+              "newest",
+              "price_low_to_high",
+              "price_high_to_low"
+            ]
+          },
+          "maxListings": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20
+          },
+          "includeDetails": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "location"
+        ]
+      }
+    }
+  ],
+  "input": "Find the 5 newest 1-2 bedroom apartments in austin-tx between $1,400 and $3,200."
+}

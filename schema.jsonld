@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Hotpads Rental Scraper MCP Wrapper Kit",
+      "description": "MIT-licensed Node.js and Python MCP stdio server for Hotpads Rental Scraper on RapidAPI.",
+      "codeRepository": "https://github.com/benthepythondev00/hotpads-rental-scraper-mcp",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": [
+        "JavaScript",
+        "Python"
+      ],
+      "runtimePlatform": [
+        "Node.js >= 18",
+        "Python >= 3.10"
+      ],
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "author": {
+        "@type": "Person",
+        "name": "benthepythondev00",
+        "url": "https://github.com/benthepythondev00"
+      },
+      "about": {
+        "@type": "WebAPI",
+        "name": "Hotpads Rental Scraper",
+        "url": "https://rapidapi.com/benthepythondev0/api/hotpads-rental-scraper",
+        "documentation": "https://rapidapi.com/benthepythondev0/api/hotpads-rental-scraper",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "BASIC",
+            "price": "0.00",
+            "priceCurrency": "USD",
+            "description": "10 requests per month hard cap (up to 200 listings at 20 per request)"
+          },
+          {
+            "@type": "Offer",
+            "name": "PRO",
+            "price": "4.99",
+            "priceCurrency": "USD",
+            "description": "1,500 requests per month (up to 30,000 listings at 20 per request)"
+          },
+          {
+            "@type": "Offer",
+            "name": "ULTRA",
+            "price": "29.99",
+            "priceCurrency": "USD",
+            "description": "12,000 requests per month (up to 240,000 listings at 20 per request)"
+          },
+          {
+            "@type": "Offer",
+            "name": "MEGA",
+            "price": "99.99",
+            "priceCurrency": "USD",
+            "description": "45,449 requests per month (up to 908,980 listings at 20 per request)"
+          }
+        ]
+      }
+    }
+  ]
+}

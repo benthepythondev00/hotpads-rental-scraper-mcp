@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/hotpads-rental-scraper-mcp",
+  "title": "Hotpads Rental Scraper MCP (US Rentals, Pet Policy, Schools & Lead Score)",
+  "description": "MIT-licensed stdio MCP wrapper for the Hotpads Rental Scraper API on RapidAPI. Search US apartments, houses, condos, townhomes, and rooms by city or ZIP with 39 structured fields, newest-first sorting, direct URL detail enrichment, pet policy, schools, and 0-100 lead scores.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/hotpads-rental-scraper-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "hotpads-rental-scraper-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "RAPIDAPI_KEY",
+          "description": "Your RapidAPI key subscribed to Hotpads Rental Scraper.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+[mcp_servers.hotpads-rental-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/hotpads-rental-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.hotpads-rental-scraper.env]
+RAPIDAPI_KEY = "YOUR_RAPIDAPI_KEY"
